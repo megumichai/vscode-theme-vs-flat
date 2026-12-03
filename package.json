@@ -16,8 +16,7 @@
   "scripts": {
     "package": "vsce package --no-dependencies",
     "publish": "vsce publish --no-dependencies",
-    "publish:openvsx": "ovsx publish -i vs-flat-*.vsix",
-    "sort:json": "node scripts/sort-json.mjs"
+    "publish:openvsx": "ovsx publish -i vs-flat-*.vsix"
   },
   "engines": {
     "vscode": "^1.80.0"
