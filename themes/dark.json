@@ -638,18 +638,6 @@
   "name": "VS Flat Dark",
   "semanticHighlighting": true,
   "semanticTokenColors": {
-    "*.declaration": {
-      "bold": false,
-      "underline": false
-    },
-    "*.defaultLibrary": {
-      "bold": false,
-      "underline": false
-    },
-    "*.storage": {
-      "bold": false,
-      "underline": false
-    },
     "customLiteral": {
       "foreground": "#D4D4D4"
     },
@@ -667,6 +655,18 @@
     },
     "typeParameter": {
       "bold": true,
+      "underline": false
+    },
+    "*.declaration": {
+      "bold": false,
+      "underline": false
+    },
+    "*.defaultLibrary": {
+      "bold": false,
+      "underline": false
+    },
+    "*.storage": {
+      "bold": false,
       "underline": false
     }
   },
@@ -733,10 +733,7 @@
       }
     },
     {
-      "scope": [
-        "entity.name.tag.css",
-        "entity.name.tag.less"
-      ],
+      "scope": ["entity.name.tag.css", "entity.name.tag.less"],
       "settings": {
         "foreground": "#d7ba7d"
       }
@@ -845,10 +842,7 @@
       }
     },
     {
-      "scope": [
-        "meta.preprocessor",
-        "entity.name.function.preprocessor"
-      ],
+      "scope": ["meta.preprocessor", "entity.name.function.preprocessor"],
       "settings": {
         "foreground": "#569cd6"
       }
@@ -890,10 +884,7 @@
       }
     },
     {
-      "scope": [
-        "storage.modifier",
-        "keyword.operator.noexcept"
-      ],
+      "scope": ["storage.modifier", "keyword.operator.noexcept"],
       "settings": {
         "foreground": "#569cd6"
       }
@@ -939,9 +930,7 @@
     },
     {
       "name": "Reset JavaScript string interpolation expression",
-      "scope": [
-        "meta.template.expression"
-      ],
+      "scope": ["meta.template.expression"],
       "settings": {
         "foreground": "#d4d4d4"
       }
@@ -1049,10 +1038,7 @@
     },
     {
       "name": "TypeScript type and interface names",
-      "scope": [
-        "entity.name.type.ts",
-        "entity.name.interface.ts"
-      ],
+      "scope": ["entity.name.type.ts", "entity.name.interface.ts"],
       "settings": {
         "fontStyle": "underline"
       }

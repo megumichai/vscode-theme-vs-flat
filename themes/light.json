@@ -638,18 +638,6 @@
   "name": "VS Flat Light",
   "semanticHighlighting": true,
   "semanticTokenColors": {
-    "*.declaration": {
-      "bold": false,
-      "underline": false
-    },
-    "*.defaultLibrary": {
-      "bold": false,
-      "underline": false
-    },
-    "*.storage": {
-      "bold": false,
-      "underline": false
-    },
     "customLiteral": {
       "foreground": "#000000"
     },
@@ -667,6 +655,18 @@
     },
     "typeParameter": {
       "bold": true,
+      "underline": false
+    },
+    "*.declaration": {
+      "bold": false,
+      "underline": false
+    },
+    "*.defaultLibrary": {
+      "bold": false,
+      "underline": false
+    },
+    "*.storage": {
+      "bold": false,
       "underline": false
     }
   },
@@ -734,10 +734,7 @@
       }
     },
     {
-      "scope": [
-        "entity.name.tag.css",
-        "entity.name.tag.less"
-      ],
+      "scope": ["entity.name.tag.css", "entity.name.tag.less"],
       "settings": {
         "foreground": "#8a5a00"
       }
@@ -849,10 +846,7 @@
       }
     },
     {
-      "scope": [
-        "meta.preprocessor",
-        "entity.name.function.preprocessor"
-      ],
+      "scope": ["meta.preprocessor", "entity.name.function.preprocessor"],
       "settings": {
         "foreground": "#0000ff"
       }
@@ -888,10 +882,7 @@
       }
     },
     {
-      "scope": [
-        "storage.modifier",
-        "keyword.operator.noexcept"
-      ],
+      "scope": ["storage.modifier", "keyword.operator.noexcept"],
       "settings": {
         "foreground": "#0000ff"
       }
@@ -947,9 +938,7 @@
     },
     {
       "name": "Reset JavaScript string interpolation expression",
-      "scope": [
-        "meta.template.expression"
-      ],
+      "scope": ["meta.template.expression"],
       "settings": {
         "foreground": "#000000"
       }
@@ -980,9 +969,7 @@
       }
     },
     {
-      "scope": [
-        "support.type.property-name.json"
-      ],
+      "scope": ["support.type.property-name.json"],
       "settings": {
         "foreground": "#0451a5"
       }
@@ -1079,10 +1066,7 @@
     },
     {
       "name": "TypeScript type and interface names",
-      "scope": [
-        "entity.name.type.ts",
-        "entity.name.interface.ts"
-      ],
+      "scope": ["entity.name.type.ts", "entity.name.interface.ts"],
       "settings": {
         "fontStyle": "underline"
       }
