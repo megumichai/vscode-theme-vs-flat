@@ -608,7 +608,7 @@
     "testing.uncoveredBranchBackground": "#0000000a",
     "textBlockQuote.background": "#0000000a",
     "textBlockQuote.border": "#00000000",
-    "textCodeBlock.background": "#0000000a",
+    "textCodeBlock.background": "#0000001a",
     "textLink.activeForeground": "#000000",
     "textLink.foreground": "#2b2c2d",
     "textPreformat.background": "#0000000a",
