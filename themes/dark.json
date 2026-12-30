@@ -148,6 +148,7 @@
     "editorActionList.focusBackground": "#ffffff0a",
     "editorActionList.focusForeground": "#e8e9ea",
     "editorActionList.foreground": "#cfd0d1",
+    "editorBracketMatch.border": "#ffffff",
     "editorCodeLens.foreground": "#7d7f82",
     "editorCommentsWidget.rangeActiveBackground": "#ffffff14",
     "editorCommentsWidget.rangeBackground": "#ffffff0a",
